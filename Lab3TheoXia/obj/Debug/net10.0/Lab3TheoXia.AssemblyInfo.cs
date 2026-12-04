@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab3TheoXia")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+031178928e9cb8cea6c23c6279bd5d4522aa9841")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6fe32dea427ecd6f371fa15715022ef6105de517")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab3TheoXia")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab3TheoXia")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

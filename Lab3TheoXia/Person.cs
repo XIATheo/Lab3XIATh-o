@@ -4,15 +4,12 @@ namespace Lab3TheoXia
 {
     public class Person
     {
-        // Propriétés auto-implémentées (Getter et Setter)
         public string FirstName { get; set; }
         public string LastName { get; set; }
         public string City { get; set; }
-
-        // Propriété avec Getter/Setter explicite et validation
         private int _age;
         public int Age
-        {
+        {cd ..
             get { return _age; }
             set
             {
@@ -27,8 +24,6 @@ namespace Lab3TheoXia
                 }
             }
         }
-
-        // Constructeur
         public Person(string firstName, string lastName, int age, string city)
         {
             FirstName = firstName;
@@ -37,13 +32,10 @@ namespace Lab3TheoXia
             City = city;
         }
 
-        // Méthode 1 : Afficher les informations
         public void DisplayInfo()
         {
             Console.WriteLine($"Nom : {FirstName} {LastName} | Âge : {Age} ans | Ville : {City}");
         }
-
-        // Méthode 2 : Incrémenter l'âge
         public void CelebrateBirthday()
         {
             Age++;
