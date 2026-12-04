@@ -9,7 +9,7 @@ namespace Lab3TheoXia
         public string City { get; set; }
         private int _age;
         public int Age
-        {cd ..
+        {
             get { return _age; }
             set
             {
