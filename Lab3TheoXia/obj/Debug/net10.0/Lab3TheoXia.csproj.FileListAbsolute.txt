@@ -1,0 +1,15 @@
+/workspaces/Lab3XIATh-o/Lab3TheoXia/bin/Debug/net10.0/Lab3TheoXia
+/workspaces/Lab3XIATh-o/Lab3TheoXia/bin/Debug/net10.0/Lab3TheoXia.deps.json
+/workspaces/Lab3XIATh-o/Lab3TheoXia/bin/Debug/net10.0/Lab3TheoXia.runtimeconfig.json
+/workspaces/Lab3XIATh-o/Lab3TheoXia/bin/Debug/net10.0/Lab3TheoXia.dll
+/workspaces/Lab3XIATh-o/Lab3TheoXia/bin/Debug/net10.0/Lab3TheoXia.pdb
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/Lab3TheoXia.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/Lab3TheoXia.AssemblyInfoInputs.cache
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/Lab3TheoXia.AssemblyInfo.cs
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/Lab3TheoXia.csproj.CoreCompileInputs.cache
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/Lab3TheoXia.sourcelink.json
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/Lab3TheoXia.dll
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/refint/Lab3TheoXia.dll
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/Lab3TheoXia.pdb
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/Lab3TheoXia.genruntimeconfig.cache
+/workspaces/Lab3XIATh-o/Lab3TheoXia/obj/Debug/net10.0/ref/Lab3TheoXia.dll
